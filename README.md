@@ -48,6 +48,8 @@
 
 ## Broadcasting Software
 
+* [CamSwitch](https://camswitch.app/) 💰 – macOS. Switch cameras and scenes live, stream over RTMP or RTMPS, and record a live cut alongside individual camera files. Requires Apple silicon and macOS 26 or later.
+
 * [Meld Studio](https://meldstudio.co/) - macOS. Live stream production software with a polished UI and built in video effects.
 
 * [OBS Studio](https://obsproject.com/) - Crossplatform. Free and open source software for video recording and live streaming.
