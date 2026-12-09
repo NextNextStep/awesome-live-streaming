@@ -46,6 +46,8 @@
 
 * [Blackhole](https://existential.audio/blackhole/) – a modern macOS virtual audio loopback driver that allows applications to pass audio to other applications with zero additional latency. macOS only.
 
+* [Device Tool Shed Microphone Test](https://devicetoolshed.com/mic-test/) – Check microphone levels in the browser before recording or joining a call.
+
 ## Broadcasting Software
 
 * [Meld Studio](https://meldstudio.co/) - macOS. Live stream production software with a polished UI and built in video effects.
