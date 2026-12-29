@@ -107,6 +107,8 @@
 
 * [Visuals By Impulse](https://visualsbyimpulse.com/) - Free, paid and custom stream overlay design services.
 
+* [aq studio](https://aq.chat/) 💰 - Turn a prompt or image into custom overlays, alerts and chat widgets for OBS, Streamlabs or Meld. Create and preview for free. Live use requires a subscription after a two-week trial.
+
 ## Hardware
 
 ### Cameras
